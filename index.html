@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>最終課題：大学生活シミュレーション</title>
+    <style>
+        /* 全体のデザイン設定 */
+        body { font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; color: #333; line-height: 1.6; }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; background: white; min-height: 100vh; box-shadow: 0 0 15px rgba(0,0,0,0.05); }
+        
+        /* 見出し周り */
+        header { border-bottom: 2px solid #2c3e50; padding-bottom: 20px; margin-bottom: 40px; text-align: center; }
+        h1 { margin: 0; font-size: 2em; color: #2c3e50; }
+        .student-info { color: #666; font-size: 0.9em; margin-top: 10px; }
+
+        /* セクション共通 */
+        section { margin-bottom: 50px; }
+        h2 { background: #f0f4f8; padding: 10px 15px; border-left: 5px solid #3498db; font-size: 1.4em; margin-bottom: 20px; color: #2c3e50; }
+        p { margin-bottom: 15px; }
+
+        /* ボタンのデザイン */
+        .btn-container { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+        .btn { display: inline-block; padding: 12px 25px; text-decoration: none; color: white; border-radius: 5px; font-weight: bold; transition: background 0.3s; font-size: 0.95em; }
+        .btn:hover { opacity: 0.8; }
+        .btn-dl { background-color: #e74c3c; } /* 赤：ダウンロード */
+        .btn-github { background-color: #24292e; } /* 黒：GitHub */
+        .btn-doc { background-color: #3498db; } /* 青：ドキュメント */
+
+        /* PDF埋め込みエリア */
+        .pdf-preview { width: 100%; height: 500px; border: 1px solid #ddd; background: #eee; margin-top: 10px; }
+
+        /* 動画埋め込みエリア */
+        .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; background: #000; border-radius: 5px; }
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+        /* 技術リスト */
+        ul.tech-list { background: #f8f9fa; padding: 20px 40px; border-radius: 5px; }
+        ul.tech-list li { margin-bottom: 10px; }
+        code { background: #e9ecef; padding: 2px 6px; border-radius: 4px; font-family: monospace; color: #d63384; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>大学生活シミュレーションゲーム</h1>
+            <div class="student-info">
+                チーム12
+            </div>
+        </header>
+
+        <section>
+            <h2>企画書</h2>
+            <p>本プロジェクトのコンセプトおよび仕様詳細です。</p>
+            <div class="btn-container">
+                <a href="./planning.pdf" target="_blank" class="btn btn-doc">📄 企画書をダウンロード (PDF)</a>
+            </div>
+            <embed src="./planning.pdf" type="application/pdf" class="pdf-preview">
+        </section>
+
+        <section>
+            <h2>使用方法</h2>
+            <p>ゲームの起動方法および操作説明です。</p>
+            <div class="btn-container">
+                <a href="./manual.pdf" target="_blank" class="btn btn-doc">📖 操作説明書をダウンロード (PDF)</a>
+            </div>
+            <embed src="./manual.pdf" type="application/pdf" class="pdf-preview">
+        </section>
+
+        <section>
+            <h2>成果物 (ダウンロード)</h2>
+            <p>Windows PCで動作する実行ファイルおよび、開発プロジェクトのソースコードです。</p>
+            <div class="btn-container">
+                <a href="./game_win.zip" class="btn btn-dl">📥 ゲーム本体をダウンロード (.zip)</a>
+                <a href="https://github.com/ほりーのID/リポジトリ名" target="_blank" class="btn btn-github">💻 GitHubリポジトリ (Source Code)</a>
+            </div>
+            <p style="font-size:0.85em; color:#666;">※Zipファイルを解凍し、フォルダ内の <code>UniversitySim.exe</code> を実行してください。</p>
+        </section>
+
+        <section>
+            <h2>紹介ビデオ</h2>
+            <p>ゲームのプレイ映像とシステム解説です。</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/動画ID" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+
+       
+    </div>
+
+</body>
+</html>
